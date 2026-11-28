@@ -3,12 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zahraa-mahmood.vercel.app"),
-  title: "Zahraa Mahmood — Backend & Cloud Engineer",
+  title: "Zahraa Mahmood | Engineering Park",
   description:
-    "Backend-focused full-stack engineer building scalable services, payment systems, integrations, and AWS cloud infrastructure.",
+    "Explore Zahraa Mahmood’s backend and AWS work and try an interactive AI exhibit in a Three.js theme park.",
   openGraph: {
-    title: "Zahraa Mahmood | Backend & Cloud Engineer",
-    description: "Building reliable systems behind exceptional products.",
+    title: "Zahraa Mahmood | Engineering Park",
+    description: "Take the tram through backend systems, AWS infrastructure, and an interactive AI exhibit.",
     type: "website",
     url: "https://zahraa-mahmood.vercel.app",
   },
